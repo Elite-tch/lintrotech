@@ -98,9 +98,9 @@ export default function ServicesSection() {
 
             {/* Right Large Rounded Visual Frame (matching Section -2.png) */}
             <div className="lg:col-span-7">
-              <div className="bg-[#D9D9D9] rounded-[32px] w-full min-h-[300px] sm:min-h-[360px] lg:min-h-[400px] overflow-hidden relative shadow-sm border border-black/5 flex items-center justify-center">
+              <div className="bg-[#D9D9D9] rounded w-full min-h-[300px] sm:min-h-[360px] lg:min-h-[400px] overflow-hidden relative shadow flex items-center justify-center">
                 <Image
-                  src="/hero-laptop-services.jpg"
+                  src="/ui.jpg"
                   alt="Lintrotech Showcase"
                   fill
                   className="object-cover"

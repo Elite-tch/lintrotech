@@ -448,12 +448,48 @@ export default function ContactClient() {
                   <Mail size={18} style={{ color: "var(--accent)" }} />
                   hello.lintrotechteam@gmail.com
                 </a>
+                <a
+                  href="https://wa.me/2349135537940"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  style={{
+                    display: "flex",
+                    alignItems: "center",
+                    gap: 10,
+                    fontFamily: "var(--font-body)",
+                    fontSize: 15,
+                    fontWeight: 600,
+                    color: "var(--ink)",
+                    marginBottom: 20,
+                    transition: "color 0.2s",
+                  }}
+                  onMouseEnter={(e) => ((e.currentTarget as HTMLAnchorElement).style.color = "var(--accent)")}
+                  onMouseLeave={(e) => ((e.currentTarget as HTMLAnchorElement).style.color = "var(--ink)")}
+                >
+                  <span
+                    style={{
+                      width: 18,
+                      height: 18,
+                      borderRadius: "50%",
+                      display: "inline-flex",
+                      alignItems: "center",
+                      justifyContent: "center",
+                      background: "#25D366",
+                      color: "#fff",
+                      fontSize: 10,
+                      fontWeight: 800,
+                    }}
+                  >
+                    WA
+                  </span>
+                  +234 913 553 7940
+                </a>
 
                 <div style={{ display: "flex", gap: 8 }}>
                   {[
-                    { icon: <GithubIcon />, href: "https://github.com", label: "GitHub" },
-                    { icon: <LinkedinIcon />, href: "https://linkedin.com", label: "LinkedIn" },
-                    { icon: <XIcon />, href: "https://twitter.com", label: "Twitter" },
+                    { icon: <GithubIcon />, href: "https://github.com/Elite-tch", label: "GitHub" },
+                    { icon: <LinkedinIcon />, href: "https://www.linkedin.com/in/izuchukwu-johnbosco-a29663360/", label: "LinkedIn" },
+                    { icon: <XIcon />, href: "https://x.com/IzuchukwuJ99034", label: "X" },
                   ].map((s) => (
                     <a
                       key={s.label}

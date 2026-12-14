@@ -233,6 +233,16 @@ export default function WorkPage() {
             and brand identities delivered from concept to live production.
           </p>
 
+          <a
+            href="https://izuchukwu-johnbosco.vercel.app/"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-[#FF5B22] text-white font-sans font-semibold text-sm tracking-tight transition-all duration-200 hover:bg-[#E64B14] hover:shadow-lg hover:shadow-[#FF5B22]/25 hover:-translate-y-0.5 active:scale-[0.98] mb-8"
+          >
+            View My Full Portfolio
+            <ExternalLink className="w-4 h-4" />
+          </a>
+
           {/* Filter Pills */}
           <div className="flex flex-wrap justify-center gap-2 sm:gap-3">
             {categories.map((cat) => (
@@ -391,6 +401,17 @@ export default function WorkPage() {
             <p className="font-sans text-[#8E8E99] text-sm">No projects in this category yet.</p>
           </div>
         )}
+        <div className="mt-10 flex justify-center">
+          <a
+            href="https://izuchukwu-johnbosco.vercel.app/"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-[#EFECE6] border border-[#E7E2D8] text-[#171717] font-sans font-semibold text-sm tracking-tight transition-all duration-200 hover:bg-[#E7E2D8] hover:-translate-y-0.5"
+          >
+            View All Projects
+            <ExternalLink className="w-4 h-4" />
+          </a>
+        </div>
       </section>
 
       {/* ── PROJECT DETAIL MODAL ── */}
